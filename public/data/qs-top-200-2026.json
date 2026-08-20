@@ -1,0 +1,1812 @@
+{
+  "meta": {
+    "ranking": "QS World University Rankings 2026",
+    "published": "2025-06-19",
+    "sourceUrl": "https://www.topuniversities.com/world-university-rankings/2026",
+    "mirrorSource": "https://github.com/com-480-data-visualization/CLZ/blob/master/data/2026%20QS%20World%20University%20Rankings.csv",
+    "count": 200,
+    "note": "排名用于院校发现；具体项目与录取要求以院校官网为准。"
+  },
+  "items": [
+    {
+      "rank": "1",
+      "previousRank": "1",
+      "name": "Massachusetts Institute of Technology (MIT)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "100"
+    },
+    {
+      "rank": "2",
+      "previousRank": "2",
+      "name": "Imperial College London",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "99.4"
+    },
+    {
+      "rank": "3",
+      "previousRank": "6",
+      "name": "Stanford University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "98.9"
+    },
+    {
+      "rank": "4",
+      "previousRank": "3",
+      "name": "University of Oxford",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "97.9"
+    },
+    {
+      "rank": "5",
+      "previousRank": "4",
+      "name": "Harvard University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "97.7"
+    },
+    {
+      "rank": "6",
+      "previousRank": "5",
+      "name": "University of Cambridge",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "97.2"
+    },
+    {
+      "rank": "7",
+      "previousRank": "7",
+      "name": "ETH Zurich (Swiss Federal Institute of Technology)",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "96.7"
+    },
+    {
+      "rank": "8",
+      "previousRank": "8",
+      "name": "National University of Singapore (NUS)",
+      "country": "Singapore",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "95.9"
+    },
+    {
+      "rank": "9",
+      "previousRank": "9",
+      "name": "UCL (University College London)",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "95.8"
+    },
+    {
+      "rank": "10",
+      "previousRank": "10",
+      "name": "California Institute of Technology (Caltech)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "94.3"
+    },
+    {
+      "rank": "11",
+      "previousRank": "17",
+      "name": "The University of Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "94.2"
+    },
+    {
+      "rank": "12",
+      "previousRank": "15",
+      "name": "Nanyang Technological University, Singapore (NTU Singapore)",
+      "country": "Singapore",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "93.7"
+    },
+    {
+      "rank": "13",
+      "previousRank": "21",
+      "name": "University of Chicago",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "93"
+    },
+    {
+      "rank": "14",
+      "previousRank": "14",
+      "name": "Peking University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "92.6"
+    },
+    {
+      "rank": "15",
+      "previousRank": "11",
+      "name": "University of Pennsylvania",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "92.5"
+    },
+    {
+      "rank": "16",
+      "previousRank": "16",
+      "name": "Cornell University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "91.6"
+    },
+    {
+      "rank": "17",
+      "previousRank": "20",
+      "name": "Tsinghua University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "91.2"
+    },
+    {
+      "rank": "17",
+      "previousRank": "12",
+      "name": "University of California, Berkeley (UCB)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "91.2"
+    },
+    {
+      "rank": "19",
+      "previousRank": "13",
+      "name": "The University of Melbourne",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "90.8"
+    },
+    {
+      "rank": "20",
+      "previousRank": "19",
+      "name": "The University of New South Wales",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "90.7"
+    },
+    {
+      "rank": "21",
+      "previousRank": "23",
+      "name": "Yale University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "90.4"
+    },
+    {
+      "rank": "22",
+      "previousRank": "26",
+      "name": "École Polytechnique Fédérale de Lausanne",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "90.2"
+    },
+    {
+      "rank": "22",
+      "previousRank": "28",
+      "name": "Technical University of Munich",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "90.2"
+    },
+    {
+      "rank": "24",
+      "previousRank": "32",
+      "name": "Johns Hopkins University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "89.7"
+    },
+    {
+      "rank": "25",
+      "previousRank": "22",
+      "name": "Princeton University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "89.4"
+    },
+    {
+      "rank": "25",
+      "previousRank": "18",
+      "name": "The University of Sydney",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "89.4"
+    },
+    {
+      "rank": "27",
+      "previousRank": "29",
+      "name": "McGill University",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "88.9"
+    },
+    {
+      "rank": "28",
+      "previousRank": "24",
+      "name": "PSL University",
+      "country": "France",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "88.6"
+    },
+    {
+      "rank": "29",
+      "previousRank": "25",
+      "name": "University of Toronto",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "88.5"
+    },
+    {
+      "rank": "30",
+      "previousRank": "39",
+      "name": "Fudan University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "88.4"
+    },
+    {
+      "rank": "31",
+      "previousRank": "40",
+      "name": "King's College London (KCL)",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "88.3"
+    },
+    {
+      "rank": "32",
+      "previousRank": "30",
+      "name": "Australian National University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "87.4"
+    },
+    {
+      "rank": "32",
+      "previousRank": "36",
+      "name": "The Chinese University of Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "87.4"
+    },
+    {
+      "rank": "34",
+      "previousRank": "27",
+      "name": "University of Edinburgh",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "87.2"
+    },
+    {
+      "rank": "35",
+      "previousRank": "34",
+      "name": "The University of Manchester",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "86.4"
+    },
+    {
+      "rank": "36",
+      "previousRank": "37",
+      "name": "Monash University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "85.8"
+    },
+    {
+      "rank": "36",
+      "previousRank": "32",
+      "name": "The University of Tokyo",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "85.8"
+    },
+    {
+      "rank": "38",
+      "previousRank": "34",
+      "name": "Columbia University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "85.6"
+    },
+    {
+      "rank": "38",
+      "previousRank": "31",
+      "name": "Seoul National University",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "85.6"
+    },
+    {
+      "rank": "40",
+      "previousRank": "38",
+      "name": "University of British Columbia",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "85.5"
+    },
+    {
+      "rank": "41",
+      "previousRank": "46",
+      "name": "Institut Polytechnique de Paris",
+      "country": "France",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "85.4"
+    },
+    {
+      "rank": "42",
+      "previousRank": "50",
+      "name": "Northwestern University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "85.1"
+    },
+    {
+      "rank": "42",
+      "previousRank": "40",
+      "name": "The University of Queensland",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "85.1"
+    },
+    {
+      "rank": "44",
+      "previousRank": "47",
+      "name": "The Hong Kong University of Science and Technology",
+      "country": "Hong Kong SAR, China",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "84.8"
+    },
+    {
+      "rank": "45",
+      "previousRank": "44",
+      "name": "University of Michigan-Ann Arbor",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "84.7"
+    },
+    {
+      "rank": "46",
+      "previousRank": "42",
+      "name": "University of California, Los Angeles (UCLA)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "84.4"
+    },
+    {
+      "rank": "47",
+      "previousRank": "49",
+      "name": "Delft University of Technology",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "84.3"
+    },
+    {
+      "rank": "47",
+      "previousRank": "45",
+      "name": "Shanghai Jiao Tong University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "84.3"
+    },
+    {
+      "rank": "49",
+      "previousRank": "47",
+      "name": "Zhejiang University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "84"
+    },
+    {
+      "rank": "50",
+      "previousRank": "56",
+      "name": "Yonsei University",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "82.9"
+    },
+    {
+      "rank": "51",
+      "previousRank": "54",
+      "name": "University of Bristol",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "82.5"
+    },
+    {
+      "rank": "52",
+      "previousRank": "58",
+      "name": "Carnegie Mellon University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "82.3"
+    },
+    {
+      "rank": "53",
+      "previousRank": "55",
+      "name": "The University of Amsterdam",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "81.5"
+    },
+    {
+      "rank": "54",
+      "previousRank": "57",
+      "name": "The Hong Kong Polytechnic University",
+      "country": "Hong Kong SAR, China",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "81.2"
+    },
+    {
+      "rank": "55",
+      "previousRank": "43",
+      "name": "New York University (NYU)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "81.1"
+    },
+    {
+      "rank": "56",
+      "previousRank": "50",
+      "name": "London School of Economics and Political Science (LSE)",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "80.5"
+    },
+    {
+      "rank": "57",
+      "previousRank": "50",
+      "name": "Kyoto University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "80.2"
+    },
+    {
+      "rank": "58",
+      "previousRank": "59",
+      "name": "Ludwig-Maximilians-Universität München",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "80.1"
+    },
+    {
+      "rank": "58",
+      "previousRank": "60",
+      "name": "Universiti Malaya (UM)",
+      "country": "Malaysia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "80.1"
+    },
+    {
+      "rank": "60",
+      "previousRank": "63",
+      "name": "KU Leuven",
+      "country": "Belgium",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "79.7"
+    },
+    {
+      "rank": "61",
+      "previousRank": "67",
+      "name": "Korea University",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "79.6"
+    },
+    {
+      "rank": "62",
+      "previousRank": "61",
+      "name": "Duke University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "79"
+    },
+    {
+      "rank": "63",
+      "previousRank": "62",
+      "name": "City University of Hong Kong",
+      "country": "Hong Kong SAR, China",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "78.9"
+    },
+    {
+      "rank": "63",
+      "previousRank": "68",
+      "name": "National Taiwan University (NTU)",
+      "country": "Taiwan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "78.9"
+    },
+    {
+      "rank": "65",
+      "previousRank": "65",
+      "name": "The University of Auckland",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "77.5"
+    },
+    {
+      "rank": "66",
+      "previousRank": "72",
+      "name": "University of California, San Diego (UCSD)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "76.9"
+    },
+    {
+      "rank": "67",
+      "previousRank": "101",
+      "name": "King Fahd University of Petroleum & Minerals",
+      "country": "Saudi Arabia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "76.5"
+    },
+    {
+      "rank": "68",
+      "previousRank": "66",
+      "name": "University of Texas at Austin",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "76.4"
+    },
+    {
+      "rank": "69",
+      "previousRank": "79",
+      "name": "Brown University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "76.2"
+    },
+    {
+      "rank": "70",
+      "previousRank": "73",
+      "name": "Université Paris-Saclay",
+      "country": "France",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "75.9"
+    },
+    {
+      "rank": "70",
+      "previousRank": "69",
+      "name": "University of Illinois at Urbana-Champaign",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "75.9"
+    },
+    {
+      "rank": "72",
+      "previousRank": "75",
+      "name": "Lund University",
+      "country": "Sweden",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "75.7"
+    },
+    {
+      "rank": "72",
+      "previousRank": "63",
+      "name": "Sorbonne University (merged from Paris IV & UPMC)",
+      "country": "France",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "75.7"
+    },
+    {
+      "rank": "74",
+      "previousRank": "69",
+      "name": "The University of Warwick",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "75.2"
+    },
+    {
+      "rank": "75",
+      "previousRank": "87",
+      "name": "Trinity College Dublin, The University of Dublin",
+      "country": "Ireland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "73.9"
+    },
+    {
+      "rank": "76",
+      "previousRank": "80",
+      "name": "University of Birmingham",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "73.8"
+    },
+    {
+      "rank": "77",
+      "previousRank": "77",
+      "name": "The University of Western Australia",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "73.7"
+    },
+    {
+      "rank": "78",
+      "previousRank": "74",
+      "name": "KTH Royal Institute of Technology",
+      "country": "Sweden",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "73.6"
+    },
+    {
+      "rank": "79",
+      "previousRank": "78",
+      "name": "University of Glasgow",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "73.4"
+    },
+    {
+      "rank": "80",
+      "previousRank": "84",
+      "name": "Ruprecht-Karls-Universität Heidelberg",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "73"
+    },
+    {
+      "rank": "81",
+      "previousRank": "76",
+      "name": "University of Washington",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "72.7"
+    },
+    {
+      "rank": "82",
+      "previousRank": "",
+      "name": "Adelaide University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "",
+      "overallScore": "72.6"
+    },
+    {
+      "rank": "82",
+      "previousRank": "89",
+      "name": "Pennsylvania State University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "72.6"
+    },
+    {
+      "rank": "84",
+      "previousRank": "71",
+      "name": "Universidad de Buenos Aires",
+      "country": "Argentina",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "72.3"
+    },
+    {
+      "rank": "85",
+      "previousRank": "84",
+      "name": "Tokyo Institute of Technology",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "72.1"
+    },
+    {
+      "rank": "86",
+      "previousRank": "82",
+      "name": "University of Leeds",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "72"
+    },
+    {
+      "rank": "87",
+      "previousRank": "80",
+      "name": "University of Southampton",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "71.2"
+    },
+    {
+      "rank": "88",
+      "previousRank": "108",
+      "name": "Boston University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "71.1"
+    },
+    {
+      "rank": "88",
+      "previousRank": "97",
+      "name": "Freie Universität Berlin",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "71.1"
+    },
+    {
+      "rank": "88",
+      "previousRank": "89",
+      "name": "Purdue University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "71.1"
+    },
+    {
+      "rank": "91",
+      "previousRank": "86",
+      "name": "The University of Osaka",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "71"
+    },
+    {
+      "rank": "92",
+      "previousRank": "105",
+      "name": "The University of Sheffield",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "70.9"
+    },
+    {
+      "rank": "93",
+      "previousRank": "103",
+      "name": "Uppsala University",
+      "country": "Sweden",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "70.3"
+    },
+    {
+      "rank": "94",
+      "previousRank": "89",
+      "name": "Durham University",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "70.1"
+    },
+    {
+      "rank": "94",
+      "previousRank": "96",
+      "name": "University of Alberta",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "70.1"
+    },
+    {
+      "rank": "96",
+      "previousRank": "88",
+      "name": "University of Technology Sydney",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "69.9"
+    },
+    {
+      "rank": "97",
+      "previousRank": "108",
+      "name": "The University of Nottingham",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "69.4"
+    },
+    {
+      "rank": "98",
+      "previousRank": "102",
+      "name": "Karlsruhe Institute of Technology (KIT)",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "69.1"
+    },
+    {
+      "rank": "98",
+      "previousRank": "111",
+      "name": "Politecnico di Milano",
+      "country": "Italy",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "69.1"
+    },
+    {
+      "rank": "100",
+      "previousRank": "109",
+      "name": "University of Zurich (UZH)",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "68.5"
+    },
+    {
+      "rank": "101",
+      "previousRank": "100",
+      "name": "University of Copenhagen",
+      "country": "Denmark",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "68.4"
+    },
+    {
+      "rank": "102",
+      "previousRank": "98",
+      "name": "Pohang University of Science And Technology (POSTECH)",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "67.9"
+    },
+    {
+      "rank": "103",
+      "previousRank": "145",
+      "name": "Nanjing University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "67.7"
+    },
+    {
+      "rank": "103",
+      "previousRank": "105",
+      "name": "Utrecht University",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "67.7"
+    },
+    {
+      "rank": "105",
+      "previousRank": "94",
+      "name": "Lomonosov Moscow State University",
+      "country": "Russian Federation",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "67.6"
+    },
+    {
+      "rank": "105",
+      "previousRank": "99",
+      "name": "Rheinisch-Westfälische Technische Hochschule Aachen",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "67.6"
+    },
+    {
+      "rank": "107",
+      "previousRank": "109",
+      "name": "Technical University of Denmark",
+      "country": "Denmark",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "67.5"
+    },
+    {
+      "rank": "108",
+      "previousRank": "92",
+      "name": "Universidade de São Paulo (USP)",
+      "country": "Brazil",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "67.3"
+    },
+    {
+      "rank": "109",
+      "previousRank": "107",
+      "name": "Tohoku University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "66.7"
+    },
+    {
+      "rank": "110",
+      "previousRank": "120",
+      "name": "Queen Mary University of London (QMUL)",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "66.6"
+    },
+    {
+      "rank": "110",
+      "previousRank": "116",
+      "name": "University of Wisconsin-Madison",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "66.6"
+    },
+    {
+      "rank": "112",
+      "previousRank": "122",
+      "name": "Qatar University",
+      "country": "Qatar",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "66.5"
+    },
+    {
+      "rank": "113",
+      "previousRank": "104",
+      "name": "University of St Andrews",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "66.4"
+    },
+    {
+      "rank": "114",
+      "previousRank": "113",
+      "name": "Aalto University",
+      "country": "Finland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "66.3"
+    },
+    {
+      "rank": "114",
+      "previousRank": "130",
+      "name": "University of California, Davis",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "66.3"
+    },
+    {
+      "rank": "116",
+      "previousRank": "93",
+      "name": "Pontificia Universidad Católica de Chile",
+      "country": "Chile",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "66.1"
+    },
+    {
+      "rank": "116",
+      "previousRank": "117",
+      "name": "University of Helsinki",
+      "country": "Finland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "66.1"
+    },
+    {
+      "rank": "118",
+      "previousRank": "126",
+      "name": "University College Dublin",
+      "country": "Ireland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "66"
+    },
+    {
+      "rank": "119",
+      "previousRank": "141",
+      "name": "Leiden University",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "65.7"
+    },
+    {
+      "rank": "119",
+      "previousRank": "141",
+      "name": "Rice University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "65.7"
+    },
+    {
+      "rank": "119",
+      "previousRank": "119",
+      "name": "University of Oslo",
+      "country": "Norway",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "65.7"
+    },
+    {
+      "rank": "119",
+      "previousRank": "115",
+      "name": "University of Waterloo",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "65.7"
+    },
+    {
+      "rank": "123",
+      "previousRank": "114",
+      "name": "Georgia Institute of Technology",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "65.5"
+    },
+    {
+      "rank": "123",
+      "previousRank": "150",
+      "name": "Indian Institute of Technology Delhi (IITD)",
+      "country": "India",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "65.5"
+    },
+    {
+      "rank": "125",
+      "previousRank": "123",
+      "name": "RMIT University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "65.3"
+    },
+    {
+      "rank": "126",
+      "previousRank": "123",
+      "name": "Sungkyunkwan University",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "65.2"
+    },
+    {
+      "rank": "126",
+      "previousRank": "138",
+      "name": "Universiti Kebangsaan Malaysia (UKM)",
+      "country": "Malaysia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "65.2"
+    },
+    {
+      "rank": "128",
+      "previousRank": "132",
+      "name": "Sapienza University of Rome",
+      "country": "Italy",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "64.9"
+    },
+    {
+      "rank": "129",
+      "previousRank": "118",
+      "name": "Indian Institute of Technology Bombay (IITB)",
+      "country": "India",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "64.8"
+    },
+    {
+      "rank": "130",
+      "previousRank": "126",
+      "name": "Humboldt-Universität zu Berlin",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "64.5"
+    },
+    {
+      "rank": "131",
+      "previousRank": "144",
+      "name": "Aarhus University",
+      "country": "Denmark",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "64.3"
+    },
+    {
+      "rank": "132",
+      "previousRank": "150",
+      "name": "University of Bath",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "64.2"
+    },
+    {
+      "rank": "132",
+      "previousRank": "133",
+      "name": "University of Science and Technology of China",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "64.2"
+    },
+    {
+      "rank": "134",
+      "previousRank": "148",
+      "name": "Universiti Putra Malaysia (UPM)",
+      "country": "Malaysia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "64.1"
+    },
+    {
+      "rank": "134",
+      "previousRank": "146",
+      "name": "Universiti Sains Malaysia (USM)",
+      "country": "Malaysia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "64.1"
+    },
+    {
+      "rank": "136",
+      "previousRank": "94",
+      "name": "Universidad Nacional Autónoma de México (UNAM)",
+      "country": "Mexico",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "64"
+    },
+    {
+      "rank": "137",
+      "previousRank": "129",
+      "name": "Newcastle University",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "63.9"
+    },
+    {
+      "rank": "138",
+      "previousRank": "133",
+      "name": "Alma Mater Studiorum - University of Bologna",
+      "country": "Italy",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "63.3"
+    },
+    {
+      "rank": "138",
+      "previousRank": "133",
+      "name": "Macquarie University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "63.3"
+    },
+    {
+      "rank": "140",
+      "previousRank": "136",
+      "name": "Eindhoven University of Technology",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "63.2"
+    },
+    {
+      "rank": "140",
+      "previousRank": "158",
+      "name": "Erasmus University Rotterdam",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "63.2"
+    },
+    {
+      "rank": "140",
+      "previousRank": "155",
+      "name": "University of North Carolina, Chapel Hill",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "63.2"
+    },
+    {
+      "rank": "143",
+      "previousRank": "200",
+      "name": "King Saud University",
+      "country": "Saudi Arabia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "63.1"
+    },
+    {
+      "rank": "144",
+      "previousRank": "154",
+      "name": "Texas A&M University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "63"
+    },
+    {
+      "rank": "145",
+      "previousRank": "147",
+      "name": "Technische Universität Berlin",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "62.8"
+    },
+    {
+      "rank": "146",
+      "previousRank": "125",
+      "name": "University of Southern California",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "62.6"
+    },
+    {
+      "rank": "147",
+      "previousRank": "128",
+      "name": "Stockholm University",
+      "country": "Sweden",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "62.5"
+    },
+    {
+      "rank": "147",
+      "previousRank": "159",
+      "name": "University of Groningen",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "62.5"
+    },
+    {
+      "rank": "147",
+      "previousRank": "165",
+      "name": "University of Liverpool",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "62.5"
+    },
+    {
+      "rank": "150",
+      "previousRank": "171",
+      "name": "University of Cape Town",
+      "country": "South Africa",
+      "region": "Africa",
+      "status": "Public",
+      "overallScore": "62.3"
+    },
+    {
+      "rank": "151",
+      "previousRank": "120",
+      "name": "Western University",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "62"
+    },
+    {
+      "rank": "152",
+      "previousRank": "137",
+      "name": "University of Vienna",
+      "country": "Austria",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.9"
+    },
+    {
+      "rank": "153",
+      "previousRank": "181",
+      "name": "Universiti Teknologi Malaysia (UTM)",
+      "country": "Malaysia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "61.6"
+    },
+    {
+      "rank": "153",
+      "previousRank": "155",
+      "name": "Wageningen University & Research",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.6"
+    },
+    {
+      "rank": "155",
+      "previousRank": "169",
+      "name": "University of Exeter",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.5"
+    },
+    {
+      "rank": "155",
+      "previousRank": "155",
+      "name": "University of Geneva",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.5"
+    },
+    {
+      "rank": "157",
+      "previousRank": "141",
+      "name": "Lancaster University",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.4"
+    },
+    {
+      "rank": "158",
+      "previousRank": "131",
+      "name": "University of Basel",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61.3"
+    },
+    {
+      "rank": "159",
+      "previousRank": "162",
+      "name": "Hanyang University",
+      "country": "Republic of Korea",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "61.2"
+    },
+    {
+      "rank": "160",
+      "previousRank": "165",
+      "name": "University of Barcelona",
+      "country": "Spain",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "61"
+    },
+    {
+      "rank": "161",
+      "previousRank": "152",
+      "name": "Michigan State University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "60.9"
+    },
+    {
+      "rank": "162",
+      "previousRank": "169",
+      "name": "Ghent University",
+      "country": "Belgium",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "60.8"
+    },
+    {
+      "rank": "163",
+      "previousRank": "149",
+      "name": "King Abdul Aziz University (KAU)",
+      "country": "Saudi Arabia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "60.7"
+    },
+    {
+      "rank": "164",
+      "previousRank": "152",
+      "name": "Nagoya University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "60.3"
+    },
+    {
+      "rank": "165",
+      "previousRank": "139",
+      "name": "Chalmers University of Technology",
+      "country": "Sweden",
+      "region": "Europe",
+      "status": "Private not for Profit",
+      "overallScore": "60.2"
+    },
+    {
+      "rank": "166",
+      "previousRank": "163",
+      "name": "Al-Farabi Kazakh National University",
+      "country": "Kazakhstan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "59.8"
+    },
+    {
+      "rank": "167",
+      "previousRank": "171",
+      "name": "Washington University in St. Louis",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "59.6"
+    },
+    {
+      "rank": "168",
+      "previousRank": "159",
+      "name": "University of Montreal",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "59.5"
+    },
+    {
+      "rank": "169",
+      "previousRank": "184",
+      "name": "University of York",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "59.4"
+    },
+    {
+      "rank": "170",
+      "previousRank": "173",
+      "name": "Hokkaido University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "59.3"
+    },
+    {
+      "rank": "170",
+      "previousRank": "167",
+      "name": "Kyushu University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "59.3"
+    },
+    {
+      "rank": "172",
+      "previousRank": "175",
+      "name": "Universitat Autónoma de Barcelona",
+      "country": "Spain",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "59.2"
+    },
+    {
+      "rank": "173",
+      "previousRank": "200",
+      "name": "Arizona State University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "59.1"
+    },
+    {
+      "rank": "173",
+      "previousRank": "176",
+      "name": "McMaster University",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "59.1"
+    },
+    {
+      "rank": "173",
+      "previousRank": "139",
+      "name": "Universidad de Chile",
+      "country": "Chile",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "59.1"
+    },
+    {
+      "rank": "176",
+      "previousRank": "210",
+      "name": "National Tsing Hua University",
+      "country": "Taiwan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "59"
+    },
+    {
+      "rank": "177",
+      "previousRank": "202",
+      "name": "Khalifa University of Science and Technology",
+      "country": "United Arab Emirates",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "58.8"
+    },
+    {
+      "rank": "177",
+      "previousRank": "192",
+      "name": "Tongji University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "58.8"
+    },
+    {
+      "rank": "179",
+      "previousRank": "178",
+      "name": "University of California, Santa Barbara (UCSB)",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "58.7"
+    },
+    {
+      "rank": "180",
+      "previousRank": "227",
+      "name": "Indian Institute of Technology Madras (IITM)",
+      "country": "India",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "58.4"
+    },
+    {
+      "rank": "181",
+      "previousRank": "186",
+      "name": "Cardiff University",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "57.8"
+    },
+    {
+      "rank": "182",
+      "previousRank": "196",
+      "name": "Emory University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "57.7"
+    },
+    {
+      "rank": "183",
+      "previousRank": "174",
+      "name": "Curtin University",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "57.6"
+    },
+    {
+      "rank": "184",
+      "previousRank": "161",
+      "name": "University of Bern",
+      "country": "Switzerland",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "57.5"
+    },
+    {
+      "rank": "184",
+      "previousRank": "167",
+      "name": "University of Wollongong",
+      "country": "Australia",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "57.5"
+    },
+    {
+      "rank": "186",
+      "previousRank": "194",
+      "name": "Wuhan University",
+      "country": "China (Mainland)",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "57.3"
+    },
+    {
+      "rank": "187",
+      "previousRank": "185",
+      "name": "Tecnológico de Monterrey (ITESM)",
+      "country": "Mexico",
+      "region": "Americas",
+      "status": "Private not for Profit",
+      "overallScore": "57.1"
+    },
+    {
+      "rank": "187",
+      "previousRank": "164",
+      "name": "University Complutense Madrid",
+      "country": "Spain",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "57.1"
+    },
+    {
+      "rank": "189",
+      "previousRank": "206",
+      "name": "UNIVERSITAS INDONESIA",
+      "country": "Indonesia",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "57"
+    },
+    {
+      "rank": "190",
+      "previousRank": "208",
+      "name": "Ohio State University",
+      "country": "United States of America",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "56.9"
+    },
+    {
+      "rank": "191",
+      "previousRank": "193",
+      "name": "Queen's University, Ontario",
+      "country": "Canada",
+      "region": "Americas",
+      "status": "Public",
+      "overallScore": "56.8"
+    },
+    {
+      "rank": "191",
+      "previousRank": "203",
+      "name": "Université Catholique de Louvain (UCL)",
+      "country": "Belgium",
+      "region": "Europe",
+      "status": "Private not for Profit",
+      "overallScore": "56.8"
+    },
+    {
+      "rank": "193",
+      "previousRank": "191",
+      "name": "Universität Hamburg",
+      "country": "Germany",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "56.5"
+    },
+    {
+      "rank": "194",
+      "previousRank": "172",
+      "name": "University of Reading",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "56.2"
+    },
+    {
+      "rank": "194",
+      "previousRank": "221",
+      "name": "Vrije Universiteit Amsterdam",
+      "country": "Netherlands",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "56.2"
+    },
+    {
+      "rank": "196",
+      "previousRank": "181",
+      "name": "Waseda University",
+      "country": "Japan",
+      "region": "Asia",
+      "status": "Private not for Profit",
+      "overallScore": "56.1"
+    },
+    {
+      "rank": "197",
+      "previousRank": "214",
+      "name": "University of Otago",
+      "country": "New Zealand",
+      "region": "Oceania",
+      "status": "Public",
+      "overallScore": "55.8"
+    },
+    {
+      "rank": "197",
+      "previousRank": "190",
+      "name": "Vienna University of Technology",
+      "country": "Austria",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "55.8"
+    },
+    {
+      "rank": "199",
+      "previousRank": "219",
+      "name": "National Yang Ming Chiao Tung University",
+      "country": "Taiwan",
+      "region": "Asia",
+      "status": "Public",
+      "overallScore": "55.7"
+    },
+    {
+      "rank": "199",
+      "previousRank": "206",
+      "name": "Queen's University Belfast",
+      "country": "United Kingdom",
+      "region": "Europe",
+      "status": "Public",
+      "overallScore": "55.7"
+    }
+  ]
+}
